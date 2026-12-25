@@ -65,6 +65,10 @@ cargo build --release
 
 The app is written to `target\release\rapid-browser.exe`. To build the installer, install [Inno Setup](https://jrsoftware.org) and run `BUILD-INSTALLER.bat`.
 
+## License and privacy
+
+Rapid is open source under the [MIT License](LICENSE). See the [privacy policy](PRIVACY.md) and [third-party notices](THIRD-PARTY-NOTICES.txt).
+
 ## Author
 
 Made by **KILLER_EG** · [Links](https://linktr.ee/killer_eg) · [YouTube](https://youtube.com/@ikiller_eg) · [AIOSTEAMCS2](https://aiosteamcs2.vercel.app/) · killeregcorp@gmail.com
