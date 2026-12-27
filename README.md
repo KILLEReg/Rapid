@@ -1,4 +1,6 @@
-<p align="center"><img src="docs/banner.png" alt="Rapid: a neon browser for Windows, built with Rust and WebView2"></p>
+<h1 align="center">⚡ Rapid™: a neon Windows browser</h1>
+
+<p align="center"><img src="docs/banner.png" alt="Rapid™: a neon browser for Windows, built with Rust and WebView2"></p>
 
 <p align="center">
 <img src="https://img.shields.io/badge/platform-Windows-0078D4" alt="Windows">
@@ -86,4 +88,10 @@ The app is written to `target\release\rapid-browser.exe`. To build the installer
 
 ## Author
 
-Made by **KILLER_EG** · [Links](https://linktr.ee/killer_eg) · [YouTube](https://youtube.com/@ikiller_eg) · [AIOSTEAMCS2](https://aiosteamcs2.vercel.app/) · killeregcorp@gmail.com
+Made by **[KILLER_EG](https://linktr.ee/killer_eg)** · [Links](https://linktr.ee/killer_eg) · [YouTube](https://youtube.com/@ikiller_eg) · [AIOSTEAMCS2](https://aiosteamcs2.vercel.app/) · killeregcorp@gmail.com
+
+## License
+
+Copyright © 2026 [KILLER_EG](https://linktr.ee/killer_eg). Released under the [MIT License](LICENSE).
+
+Rapid™ and the Rapid logo are trademarks of [KILLER_EG](https://linktr.ee/killer_eg).
