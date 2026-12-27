@@ -4,13 +4,23 @@
 <img src="https://img.shields.io/badge/platform-Windows-0078D4" alt="Windows">
 <img src="https://img.shields.io/badge/built%20with-Rust-ff8020" alt="Built with Rust">
 <img src="https://img.shields.io/badge/engine-WebView2-ff3b3f" alt="WebView2">
-<img src="https://img.shields.io/badge/version-0.28.0-a66bff" alt="Version 0.28.0">
+<img src="https://img.shields.io/badge/version-0.1.4-a66bff" alt="Version 0.1.4">
 </p>
 
 <h3 align="center"><a href="../../releases/latest">⬇ Download Rapid</a></h3>
 <p align="center"><i>Download to become Rapid!</i></p>
 
 ![Rapid's new tab page](docs/home-lava-dark.webp)
+
+## Why switch?
+
+- **Keeps what you typed:** refresh by accident and your text comes back. Passwords and card fields are never kept.
+- **Watch part of a page:** checks a price or notice every 5, 10, 15 or 30 minutes while Rapid is open.
+- **Scam guard:** warns about common lookalike addresses and fake login windows. It does not catch everything.
+- **Tidy tabs:** moves old tabs to a Later shelf.
+- **Your tools:** switch them on or off and pin your favourites.
+
+![Skills and tools](docs/skills-dark.webp)
 
 ## Features
 
@@ -20,6 +30,8 @@
 - **Three performance modes:** Less RAM, Normal (tabs sleep after 5, 7 or 10 minutes) and Hyper
 - **Video tools:** see-through pop-out and an Enhance button that sharpens (not AI upscaling)
 - **Screenshot tool, RAM meter and download manager** with pause and resume
+- **One-click updates** from GitHub releases
+- **History panel** with search
 - **Tab groups**, and drag a tab out into its own window
 - **Chrome Web Store extensions**
 - **Import** from Edge and Chrome
@@ -52,8 +64,15 @@ Websites and your internet provider can still see you.
 
 ## Install
 
-1. Download `RapidSetup.exe` from [Releases](../../releases/latest).
+1. Download `RapidSetup.exe` (64-bit, most PCs) or `RapidSetup-32bit.exe` from [Releases](../../releases/latest).
 2. Run it. The installer isn't code-signed, so if Windows SmartScreen appears, choose **More info → Run anyway**.
+
+### SHA-256 (version 0.1.4)
+
+```
+6be4c9af959b49331780dcca08a7f56b51f609e5489a9981a88deee28225b2a3  RapidSetup.exe
+e7993f4f59ad5e20dc38d0ea87963bfb81ffab5088c10e216d088d1eee749980  RapidSetup-32bit.exe
+```
 
 ## Build from source
 
@@ -64,10 +83,6 @@ cargo build --release
 ```
 
 The app is written to `target\release\rapid-browser.exe`. To build the installer, install [Inno Setup](https://jrsoftware.org) and run `BUILD-INSTALLER.bat`.
-
-## License and privacy
-
-Rapid is open source under the [MIT License](LICENSE). See the [privacy policy](PRIVACY.md) and [third-party notices](THIRD-PARTY-NOTICES.txt).
 
 ## Author
 
