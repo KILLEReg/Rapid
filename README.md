@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/platform-Windows-0078D4" alt="Windows">
 <img src="https://img.shields.io/badge/built%20with-Rust-ff8020" alt="Built with Rust">
 <img src="https://img.shields.io/badge/engine-WebView2-ff3b3f" alt="WebView2">
-<img src="https://img.shields.io/badge/version-0.1.4-a66bff" alt="Version 0.1.4">
+<img src="https://img.shields.io/badge/version-0.1.5-a66bff" alt="Version 0.1.5">
 </p>
 
 <h3 align="center"><a href="../../releases/latest">⬇ Download Rapid</a></h3>
@@ -33,7 +33,10 @@
 - **Video tools:** see-through pop-out and an Enhance button that sharpens (not AI upscaling)
 - **Screenshot tool, RAM meter and download manager** with pause and resume
 - **One-click updates** from GitHub releases
-- **History panel** with search
+- **Offline cat game** when the internet drops
+- **Greeting with your name** on the new tab page
+- **Backup and restore** for bookmarks, history, settings and open tabs
+- **History page and panel** with search, date filter and export
 - **Tab groups**, and drag a tab out into its own window
 - **Chrome Web Store extensions**
 - **Import** from Edge and Chrome
@@ -56,6 +59,12 @@ Websites and your internet provider can still see you.
 |---|---|
 | ![Light mode](docs/home-lava-light.webp) | ![Appearance settings](docs/appearance-dark.webp) |
 
+### History
+![History page](docs/history-dark.webp)
+
+### Offline game
+![Offline cat game](docs/offline-dark.webp)
+
 ### Performance
 ![Performance settings](docs/performance-dark.webp)
 
@@ -69,11 +78,11 @@ Websites and your internet provider can still see you.
 1. Download `RapidSetup.exe` (64-bit, most PCs) or `RapidSetup-32bit.exe` from [Releases](../../releases/latest).
 2. Run it. The installer isn't code-signed, so if Windows SmartScreen appears, choose **More info → Run anyway**.
 
-### SHA-256 (version 0.1.4)
+### SHA-256 (version 0.1.5)
 
 ```
-6be4c9af959b49331780dcca08a7f56b51f609e5489a9981a88deee28225b2a3  RapidSetup.exe
-e7993f4f59ad5e20dc38d0ea87963bfb81ffab5088c10e216d088d1eee749980  RapidSetup-32bit.exe
+b58ffb3c771b5040b4995f09867bc2e0795fde5c99d41a3be556f99337c0245b  RapidSetup.exe
+0d7a3c68bbd8fbec5dbf2258a5d7a0c06d077ada382f3bc8ea1d4b7d64ffc16e  RapidSetup-32bit.exe
 ```
 
 ## Build from source
