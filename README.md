@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/platform-Windows-0078D4" alt="Windows">
 <img src="https://img.shields.io/badge/built%20with-Rust-ff8020" alt="Built with Rust">
 <img src="https://img.shields.io/badge/engine-WebView2-ff3b3f" alt="WebView2">
-<img src="https://img.shields.io/badge/version-0.1.5-a66bff" alt="Version 0.1.5">
+<img src="https://img.shields.io/badge/version-0.1.6-a66bff" alt="Version 0.1.6">
 </p>
 
 <h3 align="center"><a href="../../releases/latest">⬇ Download Rapid</a></h3>
